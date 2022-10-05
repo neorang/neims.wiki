@@ -1,4 +1,3 @@
-# Commit 규칙
 ```
 Commit 종류: MESSAGE
 # ex) fix: 버튼 클릭 시 나타나는 버그 수정
