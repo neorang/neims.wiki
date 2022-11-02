@@ -40,3 +40,21 @@ Vue.js 개발을 위한 표준 도구
 ```bash
 $ npm i -g @vue/cli
 ```
+
+## Vue.js 프로젝트 생성 및 연동
+
+<details>
+<summary>생성 완료</summary>
+
+
+</details>
+
+## build
+
+Vue 프로젝트의 build path를 Spring Boot의 폴더로 지정했기 때문에 `resources\static` 아래 파일이 생성된다.
+
+```bash
+$ cd neims/front
+$ yarn build
+ DONE  Build complete. The ..\src\main\resources\static directory is ready to be deployed.
+```
