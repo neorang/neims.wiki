@@ -2,7 +2,7 @@
 ## npm & yarn 설치
 
 ### Node.js 설치
-[프론트엔드 개발환경의 이해: NPM](https://jeonghwan-kim.github.io/series/2019/12/09/frontend-dev-env-npm.html) (여유가 된다면 연재 전체를 읽어볼 것)
+[node.js](https://nodejs.org/ko/) 사이트를 통해 설치
 
 &nbsp;
 
