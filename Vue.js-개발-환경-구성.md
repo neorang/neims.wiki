@@ -33,3 +33,10 @@ $ yarn --version
 bash: yarn: command not found
 ```
 고급 시스템 설정 -> 환경 변수 `C:\Users\clemado1\AppData\Roaming\npm\node_modules\yarn\bin` (예시) 등록
+
+## vue-cli 설치
+Vue.js 개발을 위한 표준 도구
+
+```bash
+$ npm i -g @vue/cli
+```
