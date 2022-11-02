@@ -6,7 +6,7 @@
 
 &nbsp;
 
-#### yarn 설치
+### yarn 설치
 `npm`이 잘 설치되었다는 가정하에 `cmd`혹은 `bash`에서 아래 명령어로 `yarn`을 설치할 수 있다.
 ```bash
 npm i -g yarn
@@ -17,7 +17,7 @@ npm i -g yarn
 
 &nbsp;
 
-##### 설치 완료
+#### 설치 완료
 ```bash
 $ npm i -g yarn
 
@@ -31,7 +31,7 @@ added 1 package in 0.619s
 ```
 &nbsp;
 
-##### 환경 변수 설정
+#### 환경 변수 설정
 설치 완료 후 `yarn`을 찾을 수 없다면 환경 변수 설정이 필요하다.
 ```bash
 $ yarn --version
